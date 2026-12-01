@@ -1,6 +1,6 @@
 ## Hi, I'm Atul 👋
 
-I build robots that map a room and find their own way through it, and software that makes any USB camera ready for a video call. I'm based in Mumbai and work at **Aloestree Edtech**.
+I build robots that map a room and find their own way through it. I'm based in Mumbai and work at **Aloestree Edtech**.
 
 ![ROS 2 Humble](https://img.shields.io/badge/ROS_2-Humble-22314E?logo=ros&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
